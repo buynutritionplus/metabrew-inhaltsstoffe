@@ -101,5 +101,7 @@ Die Zutatenliste von Metabrew ist kurz und nachvollziehbar, ohne Stimulanzien-Co
 
 👉 [Metabrew mit 60-Tage-Garantie testen](https://www.klickzoid.com/8K6J8KM/BFGW9WW/?source_id=PARA&sub1=github)
 
+Eine ausführlichere Übersicht zu Zutaten, Zubereitung und Paketen findest du auf [metabrew-deutschland.de](https://metabrew-deutschland.de/).
+
 ---
 *Keine medizinische Beratung. Stand 18.12.2026.*
